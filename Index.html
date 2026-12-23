@@ -1,374 +1,228 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>For Ayushri ❤️</title>
-<meta name="theme-color" content="#fff4f6">
-
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
-
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>I'm Sorry, Ayushri ❤️</title>
 <style>
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=Poppins:wght@400;500;600&display=swap');
+
 *{box-sizing:border-box;margin:0;padding:0}
+
 body{
-font-family:'DM Sans',sans-serif;
-color:#573c48;
-background:#fff8f6;
-overflow-x:hidden
+  font-family:'Poppins',sans-serif;
+  background:linear-gradient(135deg,#fff0f5,#ffe1eb,#fff5f0);
+  color:#654454;
+  min-height:100vh;
+  overflow-x:hidden;
 }
-.bg{
-position:fixed;inset:0;z-index:-2;
-background:
-radial-gradient(circle at 10% 10%,#ffdae5,transparent 35%),
-radial-gradient(circle at 90% 80%,#eadfff,transparent 35%)
+
+main{
+  width:min(92%,650px);
+  margin:auto;
+  padding:55px 0;
+  text-align:center;
 }
-.float{
-position:fixed;z-index:-1;
-color:#dc91a8;opacity:.5;
-font-size:22px;
-animation:float 6s infinite ease-in-out
+
+.eyebrow{
+  color:#bd7891;
+  letter-spacing:4px;
+  font-size:11px;
+  text-transform:uppercase;
 }
-@keyframes float{
-50%{transform:translateY(-25px) rotate(15deg)}
+
+h1,h2{
+  font-family:'Playfair Display',serif;
+  color:#a94e72;
 }
-.container{width:min(850px,92%);margin:auto}
-.hero{
-min-height:100vh;
-display:flex;align-items:center;
-justify-content:center;text-align:center;
-padding:50px 15px
-}
-.tag{
-display:inline-block;
-padding:10px 19px;
-background:white;
-border:1px solid #f2d5df;
-border-radius:50px;
-font-size:11px;letter-spacing:2px;
-color:#bb718c;font-weight:bold
-}
-h1{
-font:700 clamp(48px,10vw,83px)/1.12 'Playfair Display',serif;
-margin:25px 0
-}
-h1 em{color:#d77898}
-.hero p{
-max-width:580px;margin:auto;
-color:#917783;line-height:1.9;font-size:16px
-}
-.heart{
-font-size:85px;margin:30px 0;
-animation:pulse 2s infinite
-}
-@keyframes pulse{
-50%{transform:scale(1.15)}
-}
-.btn{
-border:0;border-radius:50px;
-background:linear-gradient(135deg,#e58ba8,#c66d91);
-color:white;padding:15px 28px;
-font-weight:700;cursor:pointer;
-box-shadow:0 10px 25px #d8799a35;
-transition:.3s
-}
-.btn:hover{transform:translateY(-4px)}
-section.content{padding:45px 15px}
+
+h1{font-size:clamp(42px,9vw,65px);margin:20px 0}
+
 .card{
-background:#ffffffdf;
-border:1px solid #f0dce3;
-border-radius:27px;
-padding:clamp(25px,5vw,45px);
-box-shadow:0 15px 45px #a56b7815;
-margin:20px auto
+  background:#ffffffd9;
+  border:1px solid white;
+  border-radius:28px;
+  padding:35px 25px;
+  box-shadow:0 15px 45px #a94e7218;
+  margin:25px 0;
 }
-h2{
-font:700 clamp(27px,5vw,37px) 'Playfair Display',serif;
-text-align:center;margin-bottom:25px
+
+.card p{
+  line-height:2;
+  font-size:15px;
+  margin:14px 0;
 }
-.message{
-font-size:15px;line-height:2;
-color:#755d68
-}
-.message p{margin-bottom:17px}
+
+.strong{color:#b24f76;font-weight:600}
+
 .signature{
-font:700 23px 'Playfair Display',serif;
-color:#c46b8b;margin-top:25px
+  font-family:'Playfair Display',serif;
+  font-style:italic;
+  font-size:24px;
+  color:#a94e72;
+  margin-top:20px;
 }
-.ice{text-align:center}
-.ice p{
-color:#907783;line-height:1.8;
-margin-bottom:20px
+
+.heart{
+  font-size:32px;
+  animation:beat 1.5s infinite;
 }
-.choices{
-display:grid;grid-template-columns:1fr 1fr;
-gap:14px;max-width:500px;
-margin:25px auto
+@keyframes beat{50%{transform:scale(1.2)}}
+
+.icecream-area{padding:40px 10px}
+h2{font-size:34px;margin:12px 0}
+
+.icecream{
+  font-size:115px;
+  margin:25px 0;
+  cursor:pointer;
+  display:inline-block;
+  transition:transform .25s;
+  filter:drop-shadow(0 8px 8px #a94e7225);
 }
-.choice{
-background:white;border:2px solid #f1dce3;
-border-radius:20px;padding:22px 8px;
-color:#654956;font-weight:700;
-cursor:pointer;transition:.25s
+.icecream:active{transform:scale(1.2) rotate(-10deg)}
+
+.flavours{
+  display:flex;
+  flex-wrap:wrap;
+  justify-content:center;
+  gap:10px;
+  margin:20px 0;
 }
-.choice.active,.choice:hover{
-border-color:#d77898;
-background:#fff0f5;
-transform:translateY(-4px)
+
+button{
+  font-family:inherit;
+  border:0;
+  border-radius:30px;
+  padding:12px 20px;
+  cursor:pointer;
+  background:#c76c8e;
+  color:white;
+  font-size:14px;
+  transition:.2s;
 }
-.choice span{
-display:block;font-size:43px;
-margin-bottom:10px
+button:hover{transform:translateY(-3px)}
+.flavour{
+  background:white;
+  color:#a94e72;
+  border:1px solid #f1c4d3;
 }
-input,select{
-width:100%;max-width:380px;
-padding:15px;border:1px solid #e9cbd6;
-border-radius:13px;background:white;
-color:#654956;font:inherit;
-margin:8px auto 20px;
-outline:none
+.flavour.active{background:#c76c8e;color:white}
+
+#message{
+  min-height:48px;
+  line-height:1.7;
+  color:#a65d78;
+  font-size:14px;
+  margin:18px auto;
 }
-.result{
-min-height:40px;
-margin-top:20px;
-color:#bb6485;font-weight:600;
-line-height:1.8
-}
-.closing{text-align:center}
-.closing p{
-color:#856e79;line-height:2;
-font-size:15px
-}
-.closing .big{
-font-size:55px;margin-bottom:20px
-}
+
 footer{
-text-align:center;padding:35px 15px;
-font-size:12px;color:#a68c98;
-line-height:2
+  padding:35px 10px;
+  color:#b17d91;
+  font-size:12px;
 }
-.reveal{
-opacity:0;transform:translateY(25px);
-transition:.8s
+
+.floating{
+  position:fixed;
+  bottom:-30px;
+  color:#e9aabe;
+  opacity:.5;
+  pointer-events:none;
+  animation:floatUp linear forwards;
 }
-.reveal.show{
-opacity:1;transform:translateY(0)
-}
-@media(max-width:500px){
-.choices{gap:9px}
-.choice{font-size:13px}
+@keyframes floatUp{
+  to{transform:translateY(-110vh) rotate(180deg);opacity:0}
 }
 </style>
 </head>
-
 <body>
 
-<div class="bg"></div>
-<div class="float" style="top:12%;left:8%">♡</div>
-<div class="float" style="top:40%;right:8%">✦</div>
-<div class="float" style="top:75%;left:7%">🌸</div>
-<div class="float" style="top:85%;right:10%">♡</div>
+<main>
+  <div class="eyebrow">A little something from Harsh</div>
+  <h1>Dear Ayushri <span>❤️</span></h1>
 
-<!-- FIRST PAGE -->
-<div class="hero">
-<div class="container">
+  <section class="card">
+    <div class="heart">💗</div>
 
-<div class="tag">A LITTLE SOMETHING FOR AYUSHRI</div>
+    <p>I'm sorry. I misunderstood you, and I'm truly sorry for everything.</p>
 
-<h1>Dear <em>Ayushri</em>,<br>I'm Sorry.</h1>
+    <p class="strong">You mean a lot to me, more than I can put into words.</p>
 
-<p>
-Sometimes words are not enough,
-but I still wanted to try.
-I made this little website just to tell you
-that I am genuinely sorry.
-</p>
+    <p>I never wanted to hurt you or make you feel bad.</p>
 
-<div class="heart">💗</div>
+    <p class="strong">I'm sorry for everything, Ayushri. ❤️</p>
 
-<button class="btn" onclick="document.getElementById('apology').scrollIntoView({behavior:'smooth'})">
-Open My Message ↓
-</button>
+    <div class="signature">— Harsh</div>
+  </section>
 
-</div>
-</div>
+  <section class="icecream-area">
+    <div class="eyebrow">A little sweetness for you</div>
+    <h2>Your Ice Cream 🍦</h2>
+    <p style="font-size:14px;color:#987483">
+      Choose your favourite flavour!
+    </p>
 
-<!-- APOLOGY -->
-<section class="content" id="apology">
-<div class="container">
+    <div class="icecream" id="icecream" onclick="scoop()">🍦</div>
 
-<div class="card reveal">
+    <div class="flavours">
+      <button class="flavour active" onclick="choose('🍦','Vanilla',this)">Vanilla</button>
+      <button class="flavour" onclick="choose('🍨','Chocolate',this)">Chocolate</button>
+      <button class="flavour" onclick="choose('🍧','Strawberry',this)">Strawberry</button>
+      <button class="flavour" onclick="choose('🍦','Butterscotch',this)">Butterscotch</button>
+    </div>
 
-<h2>A Letter From Harsh ❤️</h2>
+    <div id="message">A little sweetness, just for you. ❤️</div>
 
-<div class="message">
+    <button onclick="scoop()">Add another scoop 🍨</button>
+  </section>
 
-<p>Dear Ayushri,</p>
-
-<p>
-I'm sorry. It's my fault. I know I sometimes
-make mistakes, and I regret hurting you.
-</p>
-
-<p>
-I never meant to hurt you.
-
-I should have been more thoughtful.
-I should have understood you.
-</p>
-
-<p>
-I'm not here to make excuses or justify
-anything. I just want you to know that
-I genuinely regret what happened.
-</p>
-
-<p>
-I'm really sorry, Ayushri.
-</p>
-
-</div>
-
-<div class="signature">— Harsh ❤️</div>
-
-</div>
-</div>
-</section>
-
-<!-- ICE CREAM -->
-<section class="content">
-<div class="container">
-
-<div class="card ice reveal">
-
-<h2>A Little Ice Cream? 🍦</h2>
-
-<p>
-I would love to get you an ice cream.
-But you get to decide everything!
-</p>
-
-<h3 style="font:600 24px 'Playfair Display';">
-Cone or Cup?
-</h3>
-
-<div class="choices">
-
-<button class="choice" onclick="pick('Cone 🍦',this)">
-<span>🍦</span>ICE CREAM CONE
-</button>
-
-<button class="choice" onclick="pick('Cup 🍨',this)">
-<span>🍨</span>ICE CREAM CUP
-</button>
-
-</div>
-
-<p>Choose your favourite flavour:</p>
-
-<select id="flavour">
-<option value="">Select a flavour</option>
-<option>Chocolate 🍫</option>
-<option>Vanilla 🍦</option>
-<option>Strawberry 🍓</option>
-<option>Butterscotch</option>
-<option>Black Currant</option>
-<option>Mango 🥭</option>
-<option>Cookies and Cream</option>
-<option>Anything you like ❤️</option>
-</select>
-
-<br>
-
-<button class="btn" onclick="confirmChoice()">
-This Is What I Want ❤️
-</button>
-
-<div class="result" id="result"></div>
-
-</div>
-</div>
-</section>
-
-<!-- ENDING -->
-<section class="content">
-<div class="container">
-
-<div class="card closing reveal">
-
-<div class="big">🌷</div>
-
-<h2>One Last Thing...</h2>
-
-<p>
-I know a website cannot undo a mistake.
-<br>
-And a sorry cannot erase someone's feelings.
-<br><br>
-But I wanted to make an effort
-to tell you how genuinely I feel.
-<br><br>
-No pressure to reply.
-No expectations.
-Just a sincere apology.
-<br><br>
-Take care of yourself, Ayushri.
-</p>
-
-<div style="font-size:38px;margin-top:25px">❤️</div>
-
-<div class="signature">With sincerity, Harsh.</div>
-
-</div>
-</div>
-</section>
-
-<footer>
-Made with sincerity by Harsh ❤️<br>
-A little apology, from the heart.
-</footer>
+  <footer>Made with love by Harsh ❤️</footer>
+</main>
 
 <script>
-let selected="";
+let scoops=0;
 
-function pick(choice,button){
-selected=choice;
-document.querySelectorAll('.choice').forEach(b=>{
-b.classList.remove('active')
-});
-button.classList.add('active');
-document.getElementById('result').textContent=
-"Lovely choice! Now pick your flavour. 💗";
+function choose(emoji,flavour,button){
+  document.getElementById('icecream').textContent=emoji;
+  document.getElementById('message').textContent=
+    flavour+'! Your favourite, hopefully. ❤️';
+
+  document.querySelectorAll('.flavour').forEach(b=>{
+    b.classList.remove('active');
+  });
+  button.classList.add('active');
 }
 
-function confirmChoice(){
-let flavour=document.getElementById('flavour').value;
-let result=document.getElementById('result');
+function scoop(){
+  scoops++;
+  const messages=[
+    'One more scoop for you! ❤️',
+    'Extra sweetness, just for you! 🍦',
+    'Hope this brings a little smile! 💗',
+    'You deserve all the sweetness! 🍨',
+    'A virtual ice cream hug! ❤️'
+  ];
+  document.getElementById('message').textContent=
+    messages[(scoops-1)%messages.length];
 
-if(!selected){
-result.textContent="Please choose a cone or cup first! 😊";
-return;
-}
-if(!flavour){
-result.textContent="Please choose your favourite flavour too! 🍨";
-return;
+  const ice=document.getElementById('icecream');
+  ice.style.transform='scale(1.2) rotate(-10deg)';
+  setTimeout(()=>ice.style.transform='',250);
 }
 
-result.innerHTML=
-"Your choice: "+selected+" with "+flavour+
-". Ice cream is on me! ❤️";
+function floatingHeart(){
+  const heart=document.createElement('div');
+  heart.className='floating';
+  heart.textContent=['♡','♥','💗'][Math.floor(Math.random()*3)];
+  heart.style.left=Math.random()*100+'%';
+  heart.style.fontSize=(15+Math.random()*18)+'px';
+  heart.style.animationDuration=(6+Math.random()*5)+'s';
+  document.body.appendChild(heart);
+  setTimeout(()=>heart.remove(),11000);
 }
-
-const observer=new IntersectionObserver(entries=>{
-entries.forEach(entry=>{
-if(entry.isIntersecting){
-entry.target.classList.add('show');
-}
-});
-},{threshold:.1});
-
-document.querySelectorAll('.reveal').forEach(el=>{
-observer.observe(el);
-});
+setInterval(floatingHeart,900);
 </script>
 
 </body>
