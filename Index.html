@@ -1,107 +1,375 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="theme-color" content="#fff3f5" />
-  <title>A Little Something for Ayushri 🍦</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
-  <style>
-    :root{--ink:#49343b;--muted:#826b73;--pink:#f7cbd4;--rose:#d97791;--cream:#fffaf4;--lav:#eee7fa}
-    *{box-sizing:border-box} html{scroll-behavior:smooth}
-    body{margin:0;color:var(--ink);font-family:'DM Sans',sans-serif;background:radial-gradient(circle at 10% 8%,#ffe1e8 0,transparent 28%),radial-gradient(circle at 90% 28%,#eee5ff 0,transparent 30%),var(--cream);min-height:100vh;overflow-x:hidden}
-    .sparkle{position:fixed;pointer-events:none;opacity:.5;font-size:18px;animation:float 7s ease-in-out infinite;z-index:0}
-    @keyframes float{50%{transform:translateY(-18px) rotate(12deg)}}
-    .wrap{width:min(920px,92%);margin:auto;position:relative;z-index:1}
-    header{padding:25px 0;display:flex;justify-content:space-between;align-items:center}
-    .logo{font-weight:700;letter-spacing:.04em}.tag{font-size:.78rem;color:var(--muted);border:1px solid #efd9df;padding:8px 13px;border-radius:99px;background:#ffffff9c}
-    .hero{text-align:center;padding:64px 0 38px}
-    .eyebrow{display:inline-block;background:#fff;border:1px solid #f3dce2;border-radius:99px;padding:9px 15px;color:#a65d73;font-size:.82rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase}
-    h1{font:700 clamp(2.7rem,8vw,5.4rem)/1.04 'Playfair Display',serif;margin:24px 0 17px;letter-spacing:-.04em}
-    h1 span{color:var(--rose);font-style:italic}
-    .intro{font-size:clamp(1rem,2.5vw,1.15rem);line-height:1.8;color:var(--muted);max-width:610px;margin:0 auto}
-    .hero-art{font-size:clamp(4rem,12vw,7rem);margin:28px 0 8px;filter:drop-shadow(0 12px 12px #d58a9b30);animation:bob 3.5s ease-in-out infinite}
-    @keyframes bob{50%{transform:translateY(-9px) rotate(3deg)}}
-    .card{background:#ffffffc9;backdrop-filter:blur(12px);border:1px solid #f1dfe3;border-radius:28px;padding:clamp(23px,5vw,42px);box-shadow:0 18px 55px #9c627015;margin:28px auto}
-    h2{font:700 clamp(1.65rem,4vw,2.2rem) 'Playfair Display',serif;margin:0 0 18px}
-    .letter{font-size:1.04rem;line-height:1.95;color:#66515a}
-    .letter p{margin:0 0 15px}.signature{font:700 1.25rem 'Playfair Display',serif;color:#b65f79;margin-top:22px}
-    .ice{text-align:center}
-    .ice p{color:var(--muted);line-height:1.7;margin-top:-5px}
-    .choices{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin:25px auto 20px;max-width:520px}
-    .choice{border:1.5px solid #f0d8df;background:#fff;border-radius:20px;padding:18px 12px;cursor:pointer;color:var(--ink);font:600 1rem 'DM Sans';transition:.2s}
-    .choice:hover{transform:translateY(-3px);box-shadow:0 10px 25px #a85f771a}
-    .choice.selected{border-color:var(--rose);background:#fff0f4;box-shadow:0 0 0 3px #f7cbd455}
-    .choice .emoji{display:block;font-size:2.7rem;margin-bottom:8px}
-    .flavour{width:min(100%,380px);padding:14px 16px;border:1px solid #ead5dc;border-radius:14px;background:#fff;color:var(--ink);font:500 1rem 'DM Sans';outline:none}
-    .btn{display:inline-block;border:0;border-radius:99px;padding:15px 25px;background:linear-gradient(135deg,#d97892,#bf6684);color:#fff;font:700 .98rem 'DM Sans';cursor:pointer;box-shadow:0 10px 22px #c66c872e;transition:.2s}
-    .btn:hover{transform:translateY(-2px);filter:brightness(1.03)}
-    .response{min-height:28px;color:#a45470;font-weight:600;margin-top:16px}
-    .soft-note{text-align:center;color:#927c83;font-size:.9rem;line-height:1.7;padding:8px 0 55px}
-    footer{text-align:center;padding:20px;color:#a18b92;font-size:.8rem}
-    .heart{color:#d97892}
-    @media(max-width:560px){header{padding:18px 0}.hero{padding:48px 0 25px}.choices{gap:10px}.choice{padding:15px 8px}}
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>For Ayushri ❤️</title>
+<meta name="theme-color" content="#fff4f6">
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{
+font-family:'DM Sans',sans-serif;
+color:#573c48;
+background:#fff8f6;
+overflow-x:hidden
+}
+.bg{
+position:fixed;inset:0;z-index:-2;
+background:
+radial-gradient(circle at 10% 10%,#ffdae5,transparent 35%),
+radial-gradient(circle at 90% 80%,#eadfff,transparent 35%)
+}
+.float{
+position:fixed;z-index:-1;
+color:#dc91a8;opacity:.5;
+font-size:22px;
+animation:float 6s infinite ease-in-out
+}
+@keyframes float{
+50%{transform:translateY(-25px) rotate(15deg)}
+}
+.container{width:min(850px,92%);margin:auto}
+.hero{
+min-height:100vh;
+display:flex;align-items:center;
+justify-content:center;text-align:center;
+padding:50px 15px
+}
+.tag{
+display:inline-block;
+padding:10px 19px;
+background:white;
+border:1px solid #f2d5df;
+border-radius:50px;
+font-size:11px;letter-spacing:2px;
+color:#bb718c;font-weight:bold
+}
+h1{
+font:700 clamp(48px,10vw,83px)/1.12 'Playfair Display',serif;
+margin:25px 0
+}
+h1 em{color:#d77898}
+.hero p{
+max-width:580px;margin:auto;
+color:#917783;line-height:1.9;font-size:16px
+}
+.heart{
+font-size:85px;margin:30px 0;
+animation:pulse 2s infinite
+}
+@keyframes pulse{
+50%{transform:scale(1.15)}
+}
+.btn{
+border:0;border-radius:50px;
+background:linear-gradient(135deg,#e58ba8,#c66d91);
+color:white;padding:15px 28px;
+font-weight:700;cursor:pointer;
+box-shadow:0 10px 25px #d8799a35;
+transition:.3s
+}
+.btn:hover{transform:translateY(-4px)}
+section.content{padding:45px 15px}
+.card{
+background:#ffffffdf;
+border:1px solid #f0dce3;
+border-radius:27px;
+padding:clamp(25px,5vw,45px);
+box-shadow:0 15px 45px #a56b7815;
+margin:20px auto
+}
+h2{
+font:700 clamp(27px,5vw,37px) 'Playfair Display',serif;
+text-align:center;margin-bottom:25px
+}
+.message{
+font-size:15px;line-height:2;
+color:#755d68
+}
+.message p{margin-bottom:17px}
+.signature{
+font:700 23px 'Playfair Display',serif;
+color:#c46b8b;margin-top:25px
+}
+.ice{text-align:center}
+.ice p{
+color:#907783;line-height:1.8;
+margin-bottom:20px
+}
+.choices{
+display:grid;grid-template-columns:1fr 1fr;
+gap:14px;max-width:500px;
+margin:25px auto
+}
+.choice{
+background:white;border:2px solid #f1dce3;
+border-radius:20px;padding:22px 8px;
+color:#654956;font-weight:700;
+cursor:pointer;transition:.25s
+}
+.choice.active,.choice:hover{
+border-color:#d77898;
+background:#fff0f5;
+transform:translateY(-4px)
+}
+.choice span{
+display:block;font-size:43px;
+margin-bottom:10px
+}
+input,select{
+width:100%;max-width:380px;
+padding:15px;border:1px solid #e9cbd6;
+border-radius:13px;background:white;
+color:#654956;font:inherit;
+margin:8px auto 20px;
+outline:none
+}
+.result{
+min-height:40px;
+margin-top:20px;
+color:#bb6485;font-weight:600;
+line-height:1.8
+}
+.closing{text-align:center}
+.closing p{
+color:#856e79;line-height:2;
+font-size:15px
+}
+.closing .big{
+font-size:55px;margin-bottom:20px
+}
+footer{
+text-align:center;padding:35px 15px;
+font-size:12px;color:#a68c98;
+line-height:2
+}
+.reveal{
+opacity:0;transform:translateY(25px);
+transition:.8s
+}
+.reveal.show{
+opacity:1;transform:translateY(0)
+}
+@media(max-width:500px){
+.choices{gap:9px}
+.choice{font-size:13px}
+}
+</style>
 </head>
+
 <body>
-  <div class="sparkle" style="top:13%;left:8%">✦</div><div class="sparkle" style="top:28%;right:9%;animation-delay:1s">♡</div>
-  <div class="sparkle" style="top:65%;left:5%;animation-delay:2s">✧</div><div class="sparkle" style="top:78%;right:7%;animation-delay:3s">✦</div>
-  <div class="wrap">
-    <header><div class="logo">a little note <span class="heart">♥</span></div><div class="tag">made with care</div></header>
-    <main>
-      <section class="hero">
-        <div class="eyebrow">For Ayushri Choudari</div>
-        <h1>I'm <span>sorry.</span><br>Truly.</h1>
-        <p class="intro">I made this little corner of the internet just to say something I should have said properly: you matter, and I'm sorry I hurt you.</p>
-        <div class="hero-art" aria-label="A pink heart and ice cream">💗🍦</div>
-      </section>
 
-      <section class="card letter">
-        <h2>A few words from me</h2>
-        <p>Ayushri, I'm sorry. It's my fault, and I know that saying sorry doesn't automatically make things okay.</p>
-        <p>I never meant to hurt you, but I understand that my intentions don't erase how my actions made you feel. I sometimes get things wrong, and I'm sorry for the hurt and frustration I caused.</p>
-        <p>I'm not asking you to forget it or feel better straight away. I just want you to know that I mean this apology, and I'll try to listen better, think before I act, and do better instead of making empty promises.</p>
-        <p>Thank you for taking a moment to read this. You don't owe me an immediate reply. I just wanted to say it sincerely.</p>
-        <div class="signature">— Harsh</div>
-      </section>
+<div class="bg"></div>
+<div class="float" style="top:12%;left:8%">♡</div>
+<div class="float" style="top:40%;right:8%">✦</div>
+<div class="float" style="top:75%;left:7%">🌸</div>
+<div class="float" style="top:85%;right:10%">♡</div>
 
-      <section class="card ice">
-        <h2>Can I get you an ice cream? 🍨</h2>
-        <p>Cone or cup — completely your choice. Pick whatever makes you happy.</p>
-        <div class="choices">
-          <button class="choice" data-choice="A cone 🍦" type="button"><span class="emoji">🍦</span>Ice cream cone</button>
-          <button class="choice" data-choice="A cup 🍨" type="button"><span class="emoji">🍨</span>Ice cream cup</button>
-        </div>
-        <p>And what flavour would you like?</p>
-        <input class="flavour" id="flavour" maxlength="50" placeholder="Your favourite flavour (any one!)" aria-label="Favourite ice cream flavour">
-        <div style="margin-top:20px"><button class="btn" id="send" type="button">That's my choice ✨</button></div>
-        <div class="response" id="response" aria-live="polite"></div>
-      </section>
-      <p class="soft-note">No pressure, no expectations — just a sincere apology<br>and a little ice cream, if you'd like. <span class="heart">♥</span></p>
-    </main>
-    <footer>Made with sincerity · 2026</footer>
-  </div>
-  <script>
-    let selected = "";
-    const choices = document.querySelectorAll(".choice");
-    choices.forEach(button => button.addEventListener("click", () => {
-      choices.forEach(item => item.classList.remove("selected"));
-      button.classList.add("selected");
-      selected = button.dataset.choice;
-      document.getElementById("response").textContent = "";
-    }));
-    document.getElementById("send").addEventListener("click", () => {
-      const flavour = document.getElementById("flavour").value.trim();
-      if (!selected) {
-        document.getElementById("response").textContent = "Choose a cone or cup first 😊";
-        return;
-      }
-      const treat = flavour ? ` ${flavour} flavour` : "";
-      document.getElementById("response").textContent =
-        `A little note saved here: ${selected}${treat}. Your choice is the important part. 💗`;
-    });
-  </script>
+<!-- FIRST PAGE -->
+<div class="hero">
+<div class="container">
+
+<div class="tag">A LITTLE SOMETHING FOR AYUSHRI</div>
+
+<h1>Dear <em>Ayushri</em>,<br>I'm Sorry.</h1>
+
+<p>
+Sometimes words are not enough,
+but I still wanted to try.
+I made this little website just to tell you
+that I am genuinely sorry.
+</p>
+
+<div class="heart">💗</div>
+
+<button class="btn" onclick="document.getElementById('apology').scrollIntoView({behavior:'smooth'})">
+Open My Message ↓
+</button>
+
+</div>
+</div>
+
+<!-- APOLOGY -->
+<section class="content" id="apology">
+<div class="container">
+
+<div class="card reveal">
+
+<h2>A Letter From Harsh ❤️</h2>
+
+<div class="message">
+
+<p>Dear Ayushri,</p>
+
+<p>
+I'm sorry. It's my fault. I know I sometimes
+make mistakes, and I regret hurting you.
+</p>
+
+<p>
+I never meant to hurt you.
+
+I should have been more thoughtful.
+I should have understood you.
+</p>
+
+<p>
+I'm not here to make excuses or justify
+anything. I just want you to know that
+I genuinely regret what happened.
+</p>
+
+<p>
+I'm really sorry, Ayushri.
+</p>
+
+</div>
+
+<div class="signature">— Harsh ❤️</div>
+
+</div>
+</div>
+</section>
+
+<!-- ICE CREAM -->
+<section class="content">
+<div class="container">
+
+<div class="card ice reveal">
+
+<h2>A Little Ice Cream? 🍦</h2>
+
+<p>
+I would love to get you an ice cream.
+But you get to decide everything!
+</p>
+
+<h3 style="font:600 24px 'Playfair Display';">
+Cone or Cup?
+</h3>
+
+<div class="choices">
+
+<button class="choice" onclick="pick('Cone 🍦',this)">
+<span>🍦</span>ICE CREAM CONE
+</button>
+
+<button class="choice" onclick="pick('Cup 🍨',this)">
+<span>🍨</span>ICE CREAM CUP
+</button>
+
+</div>
+
+<p>Choose your favourite flavour:</p>
+
+<select id="flavour">
+<option value="">Select a flavour</option>
+<option>Chocolate 🍫</option>
+<option>Vanilla 🍦</option>
+<option>Strawberry 🍓</option>
+<option>Butterscotch</option>
+<option>Black Currant</option>
+<option>Mango 🥭</option>
+<option>Cookies and Cream</option>
+<option>Anything you like ❤️</option>
+</select>
+
+<br>
+
+<button class="btn" onclick="confirmChoice()">
+This Is What I Want ❤️
+</button>
+
+<div class="result" id="result"></div>
+
+</div>
+</div>
+</section>
+
+<!-- ENDING -->
+<section class="content">
+<div class="container">
+
+<div class="card closing reveal">
+
+<div class="big">🌷</div>
+
+<h2>One Last Thing...</h2>
+
+<p>
+I know a website cannot undo a mistake.
+<br>
+And a sorry cannot erase someone's feelings.
+<br><br>
+But I wanted to make an effort
+to tell you how genuinely I feel.
+<br><br>
+No pressure to reply.
+No expectations.
+Just a sincere apology.
+<br><br>
+Take care of yourself, Ayushri.
+</p>
+
+<div style="font-size:38px;margin-top:25px">❤️</div>
+
+<div class="signature">With sincerity, Harsh.</div>
+
+</div>
+</div>
+</section>
+
+<footer>
+Made with sincerity by Harsh ❤️<br>
+A little apology, from the heart.
+</footer>
+
+<script>
+let selected="";
+
+function pick(choice,button){
+selected=choice;
+document.querySelectorAll('.choice').forEach(b=>{
+b.classList.remove('active')
+});
+button.classList.add('active');
+document.getElementById('result').textContent=
+"Lovely choice! Now pick your flavour. 💗";
+}
+
+function confirmChoice(){
+let flavour=document.getElementById('flavour').value;
+let result=document.getElementById('result');
+
+if(!selected){
+result.textContent="Please choose a cone or cup first! 😊";
+return;
+}
+if(!flavour){
+result.textContent="Please choose your favourite flavour too! 🍨";
+return;
+}
+
+result.innerHTML=
+"Your choice: "+selected+" with "+flavour+
+". Ice cream is on me! ❤️";
+}
+
+const observer=new IntersectionObserver(entries=>{
+entries.forEach(entry=>{
+if(entry.isIntersecting){
+entry.target.classList.add('show');
+}
+});
+},{threshold:.1});
+
+document.querySelectorAll('.reveal').forEach(el=>{
+observer.observe(el);
+});
+</script>
+
 </body>
 </html>
